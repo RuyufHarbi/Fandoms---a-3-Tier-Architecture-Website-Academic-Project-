@@ -1,3 +1,6 @@
+  <img width="500" height="200" alt="Screenshot 2026-06-17 054814" src="https://github.com/user-attachments/assets/bc111d33-6c00-4848-a446-25c6e788a789" />
+
+
 # ꕥ Fandoms - Video Game Information Portal ꕥ
 
 Welcome to **Fandoms**, a full-stack, database-driven web application designed as an academic project to explore, catalog, and review video games. This platform features a dynamic CRUD system allowing users to view, add, edit, and delete game information, alongside a modular authentication framework.
